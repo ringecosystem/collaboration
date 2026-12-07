@@ -38,3 +38,8 @@ https://arbiscan.io/tx/0x8574733003d4470c7f5f8dd5b26f8177f50743cd0419f006949ae68
 https://etherscan.io/tx/0x12fdebd3767469eb03904268dce2bcf27081acde5e5a0a584590dc977675fc06
 https://arbiscan.io/tx/0xe23703a667abd3a62f8ac3395f759a1a513b8b12de5eae0186c8ac8cd011af34
 
+OTC Swap between Arbitrum and Etheruem
+https://arbiscan.io/tx/0xb0ee2379d49f40f8807de526d5e75ecf7c46f92f800c489f7c0e129edae67316
+https://etherscan.io/tx/0x269b1fc494c49c735c26b0199218908c83a8d34c8a2385af2c76839c903bb707
+
+
